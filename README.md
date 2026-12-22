@@ -1,8 +1,13 @@
-# ThreeIndex Solutions
+# Open source from ThreeIndex
 
-Software engineering partner specializing in AI/ML, SaaS, web and mobile development, data engineering, cloud and DevOps.
+Demos, experiments and starter projects from the team at [ThreeIndex Solutions](https://www.threeindex.com), a custom software and AI development company in Ahmedabad, India.
 
-Our projects and team live in the [ThreeIndex Solutions organization](https://github.com/ThreeIndex-Solutions).
+## Try it
 
-- Website: [threeindex.com](https://threeindex.com)
-- Email: [hello@threeindex.com](mailto:hello@threeindex.com)
+**[Numberglyph](https://github.com/threeindex/numberglyph)**: think of a number from 1 to 100, tap three symbols, and it names your number. [Play it in your browser](https://threeindex.github.io/numberglyph/).
+
+## Looking for our tools?
+
+Libraries and command-line tools that we maintain with releases live in the [ThreeIndex Solutions organization](https://github.com/ThreeIndex-Solutions). Start with [git-pinverity](https://github.com/ThreeIndex-Solutions/git-pinverity), which stops commits made with the wrong Git identity.
+
+Issues and pull requests are welcome in any repository.
